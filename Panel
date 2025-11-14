@@ -1,0 +1,19 @@
+echo -e "\e[34m==============================="
+echo -e " HemantGamerzYT"
+echo -e "===============================\e[0m"
+
+sudo apt update
+sudo apt install git -y
+git clone https://github.com/DreamHost2ws/Vpanel.git
+sudo apt install python3-pip -y
+cd Vpanel
+pip install -r requirements.txt
+pip3 install flask
+pip3 install flask-socketio
+pip3 install flask_login
+pip3 install docker
+pip3 install paramiko
+pip3 install dotenv
+pip3 install psutil
+pip3 install flask_limiter
+pip3 install flask flask-socketio flask_login docker paramiko python-dotenv psutil flask-limiter
